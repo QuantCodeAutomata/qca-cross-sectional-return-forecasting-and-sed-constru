@@ -1,0 +1,38 @@
+EXPERIMENT 1 SUMMARY
+================================================================================
+
+char_1:
+  Mean SED: -0.000000
+  Std SED: 0.000006
+  Fraction positive: 46.43%
+  Mean R2: -0.000187
+  Months: 588
+
+char_2:
+  Mean SED: -0.000000
+  Std SED: 0.000014
+  Fraction positive: 49.83%
+  Mean R2: -0.000088
+  Months: 588
+
+char_3:
+  Mean SED: -0.000000
+  Std SED: 0.000009
+  Fraction positive: 50.85%
+  Mean R2: -0.000056
+  Months: 588
+
+char_4:
+  Mean SED: -0.000000
+  Std SED: 0.000005
+  Fraction positive: 47.96%
+  Mean R2: -0.000113
+  Months: 588
+
+char_5:
+  Mean SED: -0.000001
+  Std SED: 0.000008
+  Fraction positive: 46.60%
+  Mean R2: -0.000326
+  Months: 588
+
